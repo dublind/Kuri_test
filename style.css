@@ -1,0 +1,52 @@
+* {
+    background-color: azure;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.header {
+    background-color: rgb(48, 100, 119);
+    padding: 10px;
+    text-align: center;
+}
+.header h1 {
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+    background-color: rgb(48, 100, 119);
+}
+.header nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+    list-style-type: none;
+    padding: 0;
+    background-color: rgb(48, 100, 119);
+
+}
+.header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid white;
+    border-radius: 5px;
+    background-color: rgb(48, 100, 119);
+    padding: 5px 10px;
+}
+.content {
+    padding: 20px;
+    border: 2px solid rgb(48, 100, 119);
+    margin: 10px;
+}
+.footer {
+    background-color: rgb(48, 100, 119);
+    padding: 10px;
+    text-align: center;
+}
+.footer p {
+    color: white;
+    border: 2px solid white;
+    border-radius: 5px;
+    background-color: rgb(48, 100, 119);
+    padding: 5px;
+}
